@@ -8,7 +8,7 @@ A shared collection of FinTech course slides from individual presentations and g
 
 ## Group projects
 
-Submit one set of project slides per group to [`group-projects/`](./group-projects/). Any group member can submit the slides on behalf of the team. An accompanying PDF with the same filename stem is optional.
+Submit one set of project slides per group to [`group-projects/`](./group-projects/). Any group member can submit the slides on behalf of the team. You can include a matching PDF and [link your project's GitHub repository](./CONTRIBUTING.md#project-repository) for source code and supporting materials.
 
 [Browse group projects](./group-projects/) · [Group project upload instructions](./CONTRIBUTING.md#submission-files)
 

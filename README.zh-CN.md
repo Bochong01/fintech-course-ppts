@@ -10,7 +10,7 @@
 
 ## 小组项目
 
-每组由一名组员代表提交一份项目 PPT，上传到 [`group-projects/`](./group-projects/)。可附一份同名 PDF，方便在线预览。
+每组由一名组员代表提交一份项目 PPT，上传到 [`group-projects/`](./group-projects/)。可附同名 PDF。源码和补充资料可放在小组自己的 GitHub 仓库，并在提交时[附上项目链接](./CONTRIBUTING.zh-CN.md#project-repository)。
 
 [浏览小组项目](./group-projects/README.zh-CN.md) · [小组项目上传说明](./CONTRIBUTING.zh-CN.md#submission-files)
 
